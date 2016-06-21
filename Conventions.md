@@ -1,0 +1,1 @@
+**variable & method naming** - lowercase letters joined by underscores
