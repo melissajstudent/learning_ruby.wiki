@@ -18,3 +18,21 @@ reassign variables that already have values. For example, instead of writing x =
 
 `#`
 comment
+
+`#=>`
+denotes what the line above should return
+
+`<<`
+add element to end of the array
+
+`%w`
+
+```
+    %w{10 20 #{10+20}}
+    #=> ["10", "20", "\#{10+20}"]
+
+`%W
+
+```
+    %W{10 20 #{10+20}}
+    #=> ["10", "20", "30"]
