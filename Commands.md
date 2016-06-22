@@ -10,6 +10,12 @@ use in the same manner as puts when there are values that we don't want to conve
 `puts`
 converts a value to a string and then prints it.
 
+`to_a`
+creates a range array
+
+     (1..5).to_a
+     #=> [1, 2, 3, 4, 5]
+
 `unless`
 opposite of if. Use it in simple cases where it makes the conditional easier to read.
 
