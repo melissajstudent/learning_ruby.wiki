@@ -1,7 +1,6 @@
 **variable & method naming** - lowercase letters joined by underscores
 
 **One-line Conditionals**
-----
     gets_discount = true
          price *= 0.8 if gets_discount
 
