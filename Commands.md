@@ -31,6 +31,7 @@ add element to end of the array
     %w{10 20 #{10+20}}
     #=> ["10", "20", "\#{10+20}"]
 
+
 `%W
 
 ```
