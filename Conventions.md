@@ -1,8 +1,9 @@
 **variable & method naming** - lowercase letters joined by underscores
 
 **One-line Conditionals**
-    `gets_discount = true
-         price *= 0.8 if gets_discount`
+----
+    gets_discount = true
+         price *= 0.8 if gets_discount
 
-    `skip_tax = true
-         price += price * 0.1 unless skip_tax`
+    skip_tax = true
+         price += price * 0.1 unless skip_tax
