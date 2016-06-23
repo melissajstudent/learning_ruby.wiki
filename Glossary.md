@@ -6,7 +6,9 @@
 
 **DRY** - don’t repeat yourself
 
-**Floats** - in programming, decimals; 
+**Floats** - in programming, decimals
+
+**Instance** - An instance is a unique manifestation of a class
 
 **Methods** - often called "functions" in other languages, are very similar to mathematical functions. They are given inputs ("arguments"), perform a set of actions on/with those inputs, and then "return" something at the end. Convention is snake case
 
