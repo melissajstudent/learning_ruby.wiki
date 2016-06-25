@@ -1,5 +1,7 @@
 **Argument** - information given to a method
 
+**Block** - Blocks are basically anonymous chunks of code - methods without names - that can be passed as arguments to a method.
+
 **Call** - run or execute a method
 
 **Define** - compose or write a method
