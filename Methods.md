@@ -1,30 +1,30 @@
 `all?` 
 returns true if and only if each element within the collection resulted in a true return value from the block
 
-  deadly_viper_assassination_squad =
+  `deadly_viper_assassination_squad =
   [{ id: 1, name: 'Beatrix' },
   { id: 2, name: 'O-Ren' },
   { id: 3, name: 'Vernita' },
-  { id: 4, name: 'Budd', betrays_squad: true }]
+  { id: 4, name: 'Budd', betrays_squad: true }]`
 
-  deadly_viper_assassination_squad.all? { |f| f[:name] == 'Quentin' }
+  `deadly_viper_assassination_squad.all? { |f| f[:name] == 'Quentin' }
   #=> false
   deadly_viper_assassination_squad.all? { |f| f[:id] > 0 }
-  #=> true
+  #=> true`
 
 `any?`
 returns true if any of the elements within the collection result in true
 
-  deadly_viper_assassination_squad =
+  `deadly_viper_assassination_squad =
   [{ id: 1, name: 'Beatrix' },
   { id: 2, name: 'O-Ren' },
   { id: 3, name: 'Vernita' },
-  { id: 4, name: 'Budd', betrays_squad: true }]
+  { id: 4, name: 'Budd', betrays_squad: true }]`
 
-  deadly_viper_assassination_squad.any? { |f| f[:name] == 'Beatrix' }
+  `deadly_viper_assassination_squad.any? { |f| f[:name] == 'Beatrix' }
   #=> true
   deadly_viper_assassination_squad.any? { |f| f[:name] == 'Bill' }
-  #=> false
+  #=> false`
 
 `.each`
 Use to iterate over items in an array. It does not alter the collection it iterates. This means that each is useful only for its "side effect", such as printing
