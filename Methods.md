@@ -1,11 +1,11 @@
 `all?` 
 returns true if and only if each element within the collection resulted in a true return value from the block
 
-  `deadly_viper_assassination_squad =
+  ```deadly_viper_assassination_squad =
   [{ id: 1, name: 'Beatrix' },
   { id: 2, name: 'O-Ren' },
   { id: 3, name: 'Vernita' },
-  { id: 4, name: 'Budd', betrays_squad: true }]`
+  { id: 4, name: 'Budd', betrays_squad: true }]```
 
   `deadly_viper_assassination_squad.all? { |f| f[:name] == 'Quentin' }
   #=> false
