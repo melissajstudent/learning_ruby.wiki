@@ -37,6 +37,7 @@ is called on a collection and returns a new collection of all the elements for w
 
 `.select` 
 is called on a collection and returns a new collection of all the elements for which the supplied block returns true.
+
     deadly_viper_assassination_squad =
     [{ id: 1, name: 'Beatrix' },
     { id: 2, name: 'O-Ren' },
@@ -51,3 +52,20 @@ creates a range array
 
      (1..5).to_a
      #=> [1, 2, 3, 4, 5]
+
+`yield`
+returns control to the block with called the method
+
+    def test
+    puts "You are in the method"
+    yield
+    puts "You are again back to the method"
+    yield
+    end
+
+    test {puts "You are in the block"}
+    #=> You are in the method
+    #=> You are in the block
+    #=> You are again back to the method
+    #=> You are in the block
+
