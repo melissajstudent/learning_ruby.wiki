@@ -29,7 +29,7 @@ returns true if any of the elements within the collection result in true
 `.each`
 Use to iterate over items in an array. It does not alter the collection it iterates. This means that each is useful only for its "side effect", such as printing
 
-`.map'
+`.map`
 Creates a new collection based on the action performed on it. It avoids having to create a null array and populating it by iterating over each item.
 
 `reject`
