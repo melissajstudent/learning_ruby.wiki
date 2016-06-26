@@ -2,8 +2,7 @@
 
 define a method
 
-**elsif**
-
+`elsif`
 else if. Note, there is no second 'e' in else.
 
 `p`
