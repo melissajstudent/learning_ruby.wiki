@@ -1,7 +1,9 @@
-`def`
+**def**
+
 define a method
 
 **elsif**
+
 else if. Note, there is no second 'e' in else.
 
 `p`
