@@ -6,6 +6,7 @@ define a method
 
 `else`
 shortcut
+
     def greet(name)
       if name == "Johnny"
         return "Hello, my love!"
