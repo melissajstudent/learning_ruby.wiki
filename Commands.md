@@ -6,6 +6,9 @@ else if. Note, there is no second 'e' in else.
 `p`
 use in the same manner as puts when there are values that we don't want to convert to strings; p prints the true value of an object, rather than a string-ified version of the object
 
+`prints`
+works just like puts but does not insert a new line
+
 `puts`
 converts a value to a string and then prints it.
 
