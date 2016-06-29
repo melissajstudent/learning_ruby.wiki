@@ -1,4 +1,8 @@
-`def`  define a method
+`chomp`
+chomp removes any trailing whitespace from the string gets returns
+
+`def`  
+define a method
 
 `elsif`
 else if. Note, there is no second 'e' in else.
