@@ -4,6 +4,18 @@ chomp removes any trailing whitespace from the string gets returns
 `def`  
 define a method
 
+`else`
+shortcut
+    def greet(name)
+      if name == "Johnny"
+        return "Hello, my love!"
+      else 
+        return "Hello, #{name}!"
+      end
+    end
+
+    name == 'Johnny' ? "Hello, my love!" : "Hello, #{name}!"
+
 `elsif`
 else if. Note, there is no second 'e' in else.
 
