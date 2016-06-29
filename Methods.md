@@ -35,6 +35,10 @@ Takes a hash argument and returns an Array of its keys
 `.map`
 Creates a new collection based on the action performed on it. It avoids having to create a null array and populating it by iterating over each item.
 
+    def count_by(x, n)
+      (1..n).map{|i| i*x}
+    end
+
 `.reject`
 is called on a collection and returns a new collection of all the elements for which the supplied block returns false.
 
